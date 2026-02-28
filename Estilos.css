@@ -1,0 +1,112 @@
+/* ===== Karla Alamillo Palacios
+Diseño Web II ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #c8a2ff, #e6ccff);
+    min-height: 100vh;
+}
+
+
+.navbar {
+    background-color: #7b2cbf;
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    color: #e0aaff;
+    border-bottom: 2px solid #e0aaff;
+    padding-bottom: 5px;
+}
+
+
+h1 {
+    text-align: center;
+    color: #4b0082;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+
+#buscador {
+    display: block;
+    margin: 0 auto;
+    padding: 12px;
+    width: 280px;
+    border-radius: 8px;
+    border: 2px solid #c77dff;
+    outline: none;
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#buscador:focus {
+    border-color: #9d4edd;
+    box-shadow: 0 0 8px rgba(157,78,221,0.5);
+}
+
+
+#btnBuscar {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #9d4edd;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#btnBuscar:hover {
+    background-color: #7b2cbf;
+    transform: scale(1.05);
+}
+
+
+#resultados {
+    list-style: none;
+    width: 300px;
+    margin: 20px auto;
+}
+
+#resultados li {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-left: 5px solid #c77dff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#resultados li:hover {
+    background-color: #f3e8ff;
+    transform: translateX(5px);
+}
